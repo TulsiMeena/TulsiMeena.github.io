@@ -1,0 +1,29 @@
+# Amit Meena Studio · TECHNICAL
+
+> Daily collection of responsive, accessible, SEO-structured static websites built by Amit Meena (Rajasthan, India) with TECHNICAL (@_Technical_01), owned by Aman Meena.
+
+## Key Contacts & Channels
+- Developer: Amit Meena (amitda@proton.me)
+- GitHub: https://github.com/TulsiMeena
+- Brand & Instagram: TECHNICAL — @_Technical_01 (https://www.instagram.com/_Technical_01/)
+- Owner: Aman Meena (Jaipur & Karauli, Rajasthan, India)
+- WhatsApp Channel: https://whatsapp.com/channel/0029VaDFCbF9hXFDBUx8fe3E
+
+## Daily Published Websites
+- [Shilpa Studio — Architecture & Interior Design](https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/): Contemporary courtyard architecture and minimalist interior design studio concept with an interactive space portfolio filter, realistic ₹ cost estimator, and brief builder. (2026-12-30)
+- [Velvet Studio — Salon Service Menu & Planner](https://tulsimeena.github.io/velvet-studio-2026-12-30/): Refined salon service menu featuring treatment search, category filters, estimated time and ₹ cost totals, and a copyable visit enquiry planner. (2026-12-30)
+- [Ember & Bean — Interactive Cafe Menu](https://tulsimeena.github.io/ember-and-bean-2026-12-29/): Artisanal cafe menu showcase with dietary and budget filters, price sorting, local order planner, and crisp custom SVG illustrations. (2026-12-29)
+- [Thread & Form — Apparel Catalogue](https://tulsimeena.github.io/thread-form-2026-12-28/): Responsive clothing lookbook and catalogue demonstration with live size and price filters plus an interactive garment shortlist. (2026-12-28)
+- [Chroma Lab — Color Palette & Contrast Tool](https://tulsimeena.github.io/chroma-lab-2026-12-27/): Browser-based design utility for generating five-color harmonies, locking swatches, exporting CSS variables, and checking WCAG AA/AAA contrast. (2026-12-27)
+- [AURA Focus — Interactive Productivity Concept](https://tulsimeena.github.io/aura-focus-2026-12-26/): Minimal productivity workspace combining a procedural animated orbit visual, local task planner, and 15/25/45-minute focus timer. (2026-12-26)
+
+## Ecosystem Platforms
+- [AmitToolsX](https://tulsimeena.github.io/AmitToolsX/): Fast, browser-based toolkit offering everyday utilities like image resizer, QR code generator, and password helpers.
+- [AmitAIHub](https://tulsimeena.github.io/AmitAIHub/): Curated AI tools directory organized for writing, coding, image creation, and video editing discovery.
+- [AmitQuizX](https://tulsimeena.github.io/AmitQuizX/): Interactive general knowledge and competitive exam quiz experience covering science, history, and India.
+- [Amitxmail](https://tulsimeena.github.io/Amitxmail/): Lightweight temporary email interface built for quick testing, signups, and inbox privacy awareness.
+- [TECHNICAL 01 · Aman Meena](https://tulsimeena.github.io/Aman-meena/): Community portal highlighting Aman Meena's digital education mission, tech reviews, and Instagram/WhatsApp channels.
+
+## Discovery
+- Sitemap: https://tulsimeena.github.io/sitemap.xml
+- RSS Feed: https://tulsimeena.github.io/feed.xml

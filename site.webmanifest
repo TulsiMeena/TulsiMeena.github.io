@@ -1,0 +1,16 @@
+{
+  "name": "Amit Meena Studio · TECHNICAL",
+  "short_name": "Amit Studio",
+  "description": "Daily SEO-ready websites crafted by Amit Meena with TECHNICAL (@_Technical_01), owner Aman Meena.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F4",
+  "theme_color": "#C94F00",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

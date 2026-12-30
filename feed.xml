@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Amit Meena Studio · Daily SEO Websites</title>
+    <link>https://tulsimeena.github.io/</link>
+    <description>Daily published websites engineered by Amit Meena with TECHNICAL (@_Technical_01), owner Aman Meena.</description>
+    <language>en-in</language>
+    <lastBuildDate>Wed, 30 Dec 2026 03:30:00 GMT</lastBuildDate>
+    <atom:link href="https://tulsimeena.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Shilpa Studio — Architecture &amp; Interior Design</title>
+      <link>https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/</link>
+      <guid isPermaLink="true">https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/</guid>
+      <pubDate>Wed, 30 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Editorial</category>
+      <author>amitda@proton.me (Amit Meena)</author>
+      <description>Contemporary courtyard architecture and minimalist interior design studio concept with an interactive space portfolio filter, realistic ₹ cost estimator, and brief builder.</description>
+    </item>
+    <item>
+      <title>Velvet Studio — Salon Service Menu &amp; Planner</title>
+      <link>https://tulsimeena.github.io/velvet-studio-2026-12-30/</link>
+      <guid isPermaLink="true">https://tulsimeena.github.io/velvet-studio-2026-12-30/</guid>
+      <pubDate>Wed, 30 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Business</category>
+      <author>amitda@proton.me (Amit Meena)</author>
+      <description>Refined salon service menu featuring treatment search, category filters, estimated time and ₹ cost totals, and a copyable visit enquiry planner.</description>
+    </item>
+    <item>
+      <title>Ember &amp; Bean — Interactive Cafe Menu</title>
+      <link>https://tulsimeena.github.io/ember-and-bean-2026-12-29/</link>
+      <guid isPermaLink="true">https://tulsimeena.github.io/ember-and-bean-2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Hospitality</category>
+      <author>amitda@proton.me (Amit Meena)</author>
+      <description>Artisanal cafe menu showcase with dietary and budget filters, price sorting, local order planner, and crisp custom SVG illustrations.</description>
+    </item>
+    <item>
+      <title>Thread &amp; Form — Apparel Catalogue</title>
+      <link>https://tulsimeena.github.io/thread-form-2026-12-28/</link>
+      <guid isPermaLink="true">https://tulsimeena.github.io/thread-form-2026-12-28/</guid>
+      <pubDate>Mon, 28 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Business</category>
+      <author>amitda@proton.me (Amit Meena)</author>
+      <description>Responsive clothing lookbook and catalogue demonstration with live size and price filters plus an interactive garment shortlist.</description>
+    </item>
+    <item>
+      <title>Chroma Lab — Color Palette &amp; Contrast Tool</title>
+      <link>https://tulsimeena.github.io/chroma-lab-2026-12-27/</link>
+      <guid isPermaLink="true">https://tulsimeena.github.io/chroma-lab-2026-12-27/</guid>
+      <pubDate>Sun, 27 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Tools</category>
+      <author>amitda@proton.me (Amit Meena)</author>
+      <description>Browser-based design utility for generating five-color harmonies, locking swatches, exporting CSS variables, and checking WCAG AA/AAA contrast.</description>
+    </item>
+    <item>
+      <title>AURA Focus — Interactive Productivity Concept</title>
+      <link>https://tulsimeena.github.io/aura-focus-2026-12-26/</link>
+      <guid isPermaLink="true">https://tulsimeena.github.io/aura-focus-2026-12-26/</guid>
+      <pubDate>Sat, 26 Dec 2026 03:30:00 GMT</pubDate>
+      <category>Tools</category>
+      <author>amitda@proton.me (Amit Meena)</author>
+      <description>Minimal productivity workspace combining a procedural animated orbit visual, local task planner, and 15/25/45-minute focus timer.</description>
+    </item>
+  </channel>
+</rss>

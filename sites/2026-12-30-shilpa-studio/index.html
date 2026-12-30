@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shilpa Studio — Architecture &amp; Interior Design | Amit Meena Demo</title>
+  <meta name="description" content="Shilpa Studio is a contemporary courtyard architecture and interior design portfolio demo with an interactive ₹ cost estimator and consultation brief builder by Amit Meena.">
+  <meta name="keywords" content="architecture studio website, interior design Jaipur, home construction cost calculator India, Amit Meena, TECHNICAL, _Technical_01, Aman Meena">
+  <meta name="author" content="Amit Meena">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#F7F3EC">
+  <link rel="canonical" href="https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Amit Meena Studio · TECHNICAL">
+  <meta property="og:title" content="Shilpa Studio — Architecture &amp; Interior Design Demo">
+  <meta property="og:description" content="Minimalist courtyard architecture showcase with space filter, ₹ build/interior estimator, and enquiry brief planner. Developed by Amit Meena.">
+  <meta property="og:url" content="https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/">
+  <meta property="og:image" content="https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/hero.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="2026-12-30">
+  <meta property="article:author" content="Amit Meena">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shilpa Studio — Architecture &amp; Interior Design">
+  <meta name="twitter:description" content="Portfolio concept with interactive ₹ construction &amp; interior cost estimator by Amit Meena and TECHNICAL (@_Technical_01).">
+  <meta name="twitter:image" content="https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/hero.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/#webpage",
+        "url": "https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/",
+        "name": "Shilpa Studio — Architecture & Interior Design",
+        "description": "Contemporary courtyard architecture and interior design studio demonstration with an interactive ₹ cost estimator.",
+        "datePublished": "2026-12-30",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@type": "WebSite",
+          "url": "https://tulsimeena.github.io/",
+          "name": "Amit Meena Studio · TECHNICAL"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Amit Meena",
+          "url": "https://github.com/TulsiMeena"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "TECHNICAL",
+          "founder": { "@type": "Person", "name": "Aman Meena" },
+          "sameAs": ["https://www.instagram.com/_Technical_01/"]
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Amit Meena Studio", "item": "https://tulsimeena.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Shilpa Studio", "item": "https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Shilpa Studio a real architecture firm?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Shilpa Studio is a fictional portfolio demonstration built by Amit Meena to showcase responsive editorial web design, technical SEO, and interactive estimator tools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How accurate is the ₹ cost estimator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All per-square-foot rates and timelines are illustrative planning benchmarks in Indian rupees for demonstration only. Actual project budgets vary by site conditions, structure, materials, and local labor rates."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does copying the enquiry brief submit my data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Everything runs locally in your browser. Copying the brief only places formatted text onto your clipboard so you can review or share it yourself."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #F7F3EC;
+      --surface: #FFFFFF;
+      --surface-warm: #EFE9DF;
+      --ink: #1F1C18;
+      --muted: #5F584E;
+      --line: #DFD7CA;
+      --accent: #8C4B2C;
+      --accent-dark: #6D381F;
+      --display: 'Cormorant Garamond', Georgia, serif;
+      --sans: 'Inter', system-ui, -apple-system, sans-serif;
+      --radius: 16px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    .container { width: min(100% - 2.4rem, 1180px); margin-inline: auto; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 1rem; top: 1rem; background: var(--ink); color: #fff; padding: .6rem 1rem; z-index: 99; }
+
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(247, 243, 236, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; min-height: 70px;
+    }
+    .brand { font-family: var(--display); font-size: 1.55rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+    .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; font-size: .88rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--ink); }
+    .back-hub { font-weight: 600; color: var(--accent); border: 1px solid var(--line); padding: .4rem .85rem; border-radius: 999px; background: var(--surface); }
+
+    .eyebrow { margin: 0 0 .6rem; font-size: .76rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+    h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.08; margin: 0; letter-spacing: -0.015em; }
+
+    .hero { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+    .hero-top { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 2rem; align-items: end; margin-bottom: 2.2rem; }
+    .hero h1 { font-size: clamp(2.8rem, 6vw, 4.8rem); }
+    .hero-lead { margin: 0; color: var(--muted); font-size: 1.02rem; }
+    .hero-photo { margin: 0; border-radius: 20px; overflow: hidden; border: 1px solid var(--line); }
+    .hero-photo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+
+    section { padding-block: clamp(3rem, 6vw, 5rem); border-top: 1px solid var(--line); }
+    .sec-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.5rem; margin-bottom: 2rem; }
+    .sec-head h2 { font-size: clamp(2.1rem, 4vw, 3rem); }
+
+    .filters { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .filters button {
+      border: 1px solid var(--line); background: var(--surface); color: var(--muted);
+      padding: .45rem 1rem; border-radius: 999px; font-size: .85rem; font-weight: 600; cursor: pointer;
+    }
+    .filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+    .portfolio-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+    .project-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 1.4rem; display: flex; flex-direction: column; gap: .6rem;
+    }
+    .project-meta { display: flex; justify-content: space-between; font-size: .78rem; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+    .project-card h3 { font-size: 1.6rem; }
+    .project-card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .project-specs { margin-top: auto; padding-top: .9rem; border-top: 1px solid var(--line); font-size: .82rem; color: var(--ink); display: flex; justify-content: space-between; }
+
+    .feature-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.75rem, 4vw, 3.5rem); align-items: center; }
+    .feature-split img { width: 100%; border-radius: 18px; border: 1px solid var(--line); aspect-ratio: 4 / 3; object-fit: cover; }
+    .feature-split h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); margin-bottom: 1rem; }
+    .feature-split p { color: var(--muted); margin: 0 0 1rem; }
+
+    .calc-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 1.5rem; align-items: start; }
+    .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: clamp(1.4rem, 3vw, 2.1rem); }
+    .field { margin-bottom: 1.35rem; }
+    .field label { display: flex; justify-content: space-between; font-weight: 600; font-size: .9rem; margin-bottom: .5rem; }
+    .field input[type="range"] { width: 100%; accent-color: var(--accent); }
+    .field select, .field input[type="text"] {
+      width: 100%; padding: .7rem .9rem; border-radius: 10px;
+      border: 1px solid var(--line); background: var(--bg);
+    }
+    .option-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+    .tier-btn {
+      padding: .65rem .5rem; border-radius: 10px; border: 1px solid var(--line);
+      background: var(--bg); cursor: pointer; font-size: .86rem; font-weight: 600;
+    }
+    .tier-btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+    .estimate-box { background: var(--ink); color: #F7F3EC; border-radius: 20px; padding: clamp(1.5rem, 3vw, 2.2rem); }
+    .estimate-box .eyebrow { color: #E2B397; }
+    .estimate-num { font-family: var(--display); font-size: clamp(2.4rem, 4.5vw, 3.4rem); margin: .25rem 0 1.25rem; line-height: 1; }
+    .est-rows { border-top: 1px solid rgba(255,255,255,.15); padding-top: 1rem; display: grid; gap: .65rem; font-size: .9rem; }
+    .est-row { display: flex; justify-content: space-between; gap: 1rem; }
+    .est-row span:first-child { color: rgba(247,243,236,.72); }
+    .btn-copy {
+      width: 100%; margin-top: 1.5rem; padding: .85rem 1.2rem;
+      border-radius: 999px; border: none; background: #D96934; color: #fff;
+      font-weight: 600; cursor: pointer;
+    }
+    .btn-copy:hover { background: #C25826; }
+    .demo-note { margin: .85rem 0 0; font-size: .78rem; color: rgba(247,243,236,.72); }
+    .fallback-box { width: 100%; min-height: 130px; margin-top: 1rem; border-radius: 10px; padding: .7rem; font-size: .82rem; color: var(--ink); }
+
+    .faq { max-width: 780px; border-top: 1px solid var(--line); }
+    .faq details { border-bottom: 1px solid var(--line); padding: 1.1rem 0; }
+    .faq summary { cursor: pointer; font-weight: 600; font-size: 1rem; }
+    .faq p { margin: .7rem 0 0; color: var(--muted); font-size: .94rem; }
+
+    footer { border-top: 1px solid var(--line); background: var(--surface-warm); padding-block: 2.5rem; }
+    .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    .foot p { margin: .25rem 0; font-size: .86rem; color: var(--muted); }
+    .tech-card {
+      display: inline-flex; align-items: center; gap: .8rem;
+      background: var(--surface); border: 1px solid var(--line);
+      padding: .55rem .95rem .55rem .55rem; border-radius: 14px;
+    }
+    .tech-card img { width: 48px; height: 48px; border-radius: 9px; }
+    .tech-card strong { display: block; font-size: .86rem; }
+    .tech-card span { font-size: .8rem; color: var(--muted); }
+
+    @media (max-width: 900px) {
+      .hero-top, .feature-split, .calc-grid { grid-template-columns: 1fr; }
+      .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 620px) {
+      .portfolio-grid { grid-template-columns: 1fr; }
+      .option-row { grid-template-columns: 1fr; }
+      .nav-links { gap: .9rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="./">Shilpa Studio</a>
+      <nav class="nav-links" aria-label="Studio navigation">
+        <a href="#work">Selected Work</a>
+        <a href="#philosophy">Philosophy</a>
+        <a href="#estimator">Estimator</a>
+        <a href="#faq">FAQ</a>
+        <a class="back-hub" href="../../">&#8592; All Daily Sites</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div>
+            <p class="eyebrow">Jaipur &middot; Daily Demo &middot; 30 Dec 2026</p>
+            <h1>Quiet courtyards shaped by light &amp; stone.</h1>
+          </div>
+          <p class="hero-lead">
+            A fictional architecture and interior design studio showcase built with editorial typography, responsive layouts, structured SEO, and an interactive ₹ budget planner.
+          </p>
+        </div>
+        <figure class="hero-photo">
+          <img src="hero.webp" alt="Contemporary sandstone courtyard residence in Jaipur with teak louvers and reflection pool" width="1280" height="720" fetchpriority="high">
+        </figure>
+      </div>
+    </div>
+
+    <section id="work" aria-labelledby="work-h">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">Archive</p>
+            <h2 id="work-h">Selected spaces</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" data-filter="All" aria-pressed="true">All</button>
+            <button type="button" data-filter="Residences" aria-pressed="false">Residences</button>
+            <button type="button" data-filter="Interiors" aria-pressed="false">Interiors</button>
+            <button type="button" data-filter="Hospitality" aria-pressed="false">Hospitality</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolio-grid">
+          <article class="project-card" data-cat="Residences">
+            <div class="project-meta"><span>Residences</span><span>2026</span></div>
+            <h3>Amber Courtyard House</h3>
+            <p>Sandstone plinths, vertical teak screens, and a central water court engineered for passive cooling.</p>
+            <div class="project-specs"><span>4,200 sq ft</span><span>Jaipur</span></div>
+          </article>
+          <article class="project-card" data-cat="Interiors">
+            <div class="project-meta"><span>Interiors</span><span>2026</span></div>
+            <h3>Linen &amp; Lime Pavilion</h3>
+            <p>Hand-trowelled lime plaster, travertine floors, and bespoke cane joinery bathed in diffused daylight.</p>
+            <div class="project-specs"><span>2,400 sq ft</span><span>Udaipur</span></div>
+          </article>
+          <article class="project-card" data-cat="Hospitality">
+            <div class="project-meta"><span>Hospitality</span><span>2025</span></div>
+            <h3>Veranda Tea House</h3>
+            <p>A tranquil 28-seat retreat pairing shaded terracotta arcades with minimalist timber dining tables.</p>
+            <div class="project-specs"><span>1,900 sq ft</span><span>Jodhpur</span></div>
+          </article>
+          <article class="project-card" data-cat="Residences">
+            <div class="project-meta"><span>Residences</span><span>2025</span></div>
+            <h3>Banyan Terrace Villa</h3>
+            <p>Multi-level family residence framing mature garden canopies from cantilevered reading terraces.</p>
+            <div class="project-specs"><span>5,100 sq ft</span><span>Jaipur</span></div>
+          </article>
+          <article class="project-card" data-cat="Interiors">
+            <div class="project-meta"><span>Interiors</span><span>2025</span></div>
+            <h3>Kora Loft Apartment</h3>
+            <p>Open-plan urban apartment reimagined with fluted oak storage, brass hardware, and calm tonal contrast.</p>
+            <div class="project-specs"><span>1,650 sq ft</span><span>New Delhi</span></div>
+          </article>
+          <article class="project-card" data-cat="Hospitality">
+            <div class="project-meta"><span>Hospitality</span><span>2024</span></div>
+            <h3>Stepwell Reading Library</h3>
+            <p>A quiet community reading room celebrating local craft traditions and natural cross-ventilation.</p>
+            <div class="project-specs"><span>3,100 sq ft</span><span>Bundi</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="philosophy" aria-labelledby="phil-h">
+      <div class="container feature-split">
+        <img src="interior.webp" alt="Sunlit living room opening onto a green courtyard with travertine stone floor and linen sofa" width="1080" height="810" loading="lazy">
+        <div>
+          <p class="eyebrow">Material Discipline</p>
+          <h2 id="phil-h">Designed for climate, calm, and decades of wear.</h2>
+          <p>Every room begins with sun path, breeze, and honest materials — local sandstone, lime plaster, seasoned teak, and unbleached linen — so spaces feel cooler in summer and warmer in character every year.</p>
+          <p>Instead of excess ornamentation, proportion and natural shadow carry the architecture.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="estimator" aria-labelledby="est-h">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <p class="eyebrow">Interactive Planning Tool</p>
+            <h2 id="est-h">Project budget estimator</h2>
+          </div>
+        </div>
+
+        <div class="calc-grid">
+          <div class="panel">
+            <div class="field">
+              <label for="area">
+                <span>Built-up area</span>
+                <strong id="area-label">2,200 sq ft</strong>
+              </label>
+              <input id="area" type="range" min="800" max="6000" step="100" value="2200">
+            </div>
+
+            <div class="field">
+              <label for="scope">Project scope</label>
+              <select id="scope">
+                <option value="arch">Architectural Design Only</option>
+                <option value="interior">Turnkey Interior Fit-Out</option>
+                <option value="full" selected>Full Design + Build</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Material finish tier</label>
+              <div class="option-row" role="group" aria-label="Finish tier">
+                <button class="tier-btn" type="button" data-tier="essential" aria-pressed="false">Essential</button>
+                <button class="tier-btn" type="button" data-tier="signature" aria-pressed="true">Signature</button>
+                <button class="tier-btn" type="button" data-tier="bespoke" aria-pressed="false">Bespoke</button>
+              </div>
+            </div>
+
+            <div class="field" style="margin-bottom:0">
+              <label for="city">Project city (optional)</label>
+              <input id="city" type="text" placeholder="e.g. Jaipur, Rajasthan" maxlength="80">
+            </div>
+          </div>
+
+          <aside class="estimate-box" aria-live="polite">
+            <p class="eyebrow">Illustrative ₹ Estimate</p>
+            <div class="estimate-num" id="est-total">&#8377;0</div>
+            <div class="est-rows">
+              <div class="est-row"><span>Rate benchmark</span><strong id="est-rate">—</strong></div>
+              <div class="est-row"><span>Estimated duration</span><strong id="est-time">—</strong></div>
+              <div class="est-row"><span>Selected scope</span><strong id="est-scope">—</strong></div>
+            </div>
+            <button class="btn-copy" id="copy-brief" type="button">Copy Consultation Brief</button>
+            <p class="demo-note" id="copy-status">Portfolio demonstration only. No data is transmitted or submitted.</p>
+            <textarea class="fallback-box" id="brief-fallback" readonly hidden aria-label="Consultation brief text"></textarea>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-h">
+      <div class="container">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-h" style="margin-bottom:1.5rem;font-size:clamp(2rem,3.5vw,2.7rem)">Common questions</h2>
+        <div class="faq">
+          <details>
+            <summary>Is Shilpa Studio a real architecture firm?</summary>
+            <p>No. Shilpa Studio is a fictional portfolio demonstration built by Amit Meena to showcase responsive editorial web design, technical SEO, and interactive estimator tools.</p>
+          </details>
+          <details>
+            <summary>How accurate is the &#8377; cost estimator?</summary>
+            <p>All per-square-foot rates and timelines are illustrative planning benchmarks in Indian rupees for demonstration only. Actual project budgets vary by site conditions, structure, materials, and local labor rates.</p>
+          </details>
+          <details>
+            <summary>Does copying the enquiry brief submit my data?</summary>
+            <p>No. Everything runs locally in your browser. Copying the brief only places formatted text onto your clipboard so you can review or share it yourself.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <div>
+        <p><strong style="color:var(--ink)">SHILPA STUDIO</strong> &middot; Fictional Architecture Showcase</p>
+        <p>Developed by <a href="../../" style="text-decoration:underline;color:var(--ink)">Amit Meena</a> &middot; <a href="mailto:amitda@proton.me">amitda@proton.me</a></p>
+      </div>
+      <a class="tech-card" href="https://www.instagram.com/_Technical_01/" target="_blank" rel="noopener noreferrer" aria-label="TECHNICAL Instagram channel owned by Aman Meena">
+        <img src="technical-logo.webp" alt="TECHNICAL orange and white logo" width="48" height="48">
+        <div>
+          <strong>TECHNICAL &bull; Owner: Aman Meena</strong>
+          <span>@_Technical_01 &#8599;</span>
+        </div>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const rates = {
+        arch: { label: 'Architectural Design', essential: 110, signature: 185, bespoke: 290, months: '2–4 months' },
+        interior: { label: 'Turnkey Interior Fit-Out', essential: 1350, signature: 2150, bespoke: 3400, months: '4–7 months' },
+        full: { label: 'Full Design + Build', essential: 2450, signature: 3450, bespoke: 5100, months: '10–16 months' }
+      };
+      let tier = 'signature';
+      const $ = (id) => document.getElementById(id);
+      const fmt = (n) => '\u20B9' + Math.round(n).toLocaleString('en-IN');
+
+      function update() {
+        const area = Number($('area').value);
+        const scopeKey = $('scope').value;
+        const cfg = rates[scopeKey];
+        const rate = cfg[tier];
+        const total = area * rate;
+        $('area-label').textContent = area.toLocaleString('en-IN') + ' sq ft';
+        $('est-total').textContent = fmt(total);
+        $('est-rate').textContent = fmt(rate) + ' / sq ft';
+        $('est-time').textContent = cfg.months;
+        $('est-scope').textContent = cfg.label;
+        $('brief-fallback').hidden = true;
+        return { area, scopeLabel: cfg.label, rate, total, months: cfg.months };
+      }
+
+      document.querySelectorAll('.tier-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tier = btn.dataset.tier;
+          document.querySelectorAll('.tier-btn').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          update();
+        });
+      });
+      $('area').addEventListener('input', update);
+      $('scope').addEventListener('change', update);
+
+      document.querySelectorAll('.filters button').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const f = btn.dataset.filter;
+          document.querySelectorAll('.filters button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          document.querySelectorAll('#portfolio-grid .project-card').forEach((card) => {
+            card.hidden = !(f === 'All' || card.dataset.cat === f);
+          });
+        });
+      });
+
+      $('copy-brief').addEventListener('click', async () => {
+        const est = update();
+        const city = $('city').value.trim();
+        const text = [
+          'Shilpa Studio — Consultation Brief (Demo)',
+          'Scope: ' + est.scopeLabel,
+          'Finish tier: ' + tier.charAt(0).toUpperCase() + tier.slice(1),
+          'Built-up area: ' + est.area.toLocaleString('en-IN') + ' sq ft',
+          city ? 'City: ' + city : null,
+          'Illustrative estimate: ' + fmt(est.total) + ' (' + fmt(est.rate) + '/sq ft)',
+          'Estimated duration: ' + est.months,
+          'Note: Fictional portfolio demo by Amit Meena & TECHNICAL (@_Technical_01).'
+        ].filter(Boolean).join('\n');
+
+        try {
+          await navigator.clipboard.writeText(text);
+          $('copy-status').textContent = 'Brief copied to clipboard. Demo only — no enquiry submitted.';
+        } catch {
+          $('brief-fallback').value = text;
+          $('brief-fallback').hidden = false;
+          $('brief-fallback').select();
+          $('copy-status').textContent = 'Copy the brief text from the box below.';
+        }
+      });
+
+      update();
+    })();
+  </script>
+</body>
+</html>

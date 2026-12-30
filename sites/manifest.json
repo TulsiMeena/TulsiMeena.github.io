@@ -1,0 +1,131 @@
+{
+  "siteUrl": "https://tulsimeena.github.io",
+  "owner": {
+    "developer": "Amit Meena",
+    "developerEmail": "amitda@proton.me",
+    "developerLocation": "Rajasthan, India",
+    "githubUsername": "TulsiMeena",
+    "githubUrl": "https://github.com/TulsiMeena",
+    "brandName": "TECHNICAL",
+    "brandOwner": "Aman Meena",
+    "brandLocation": "Jaipur & Karauli, Rajasthan, India",
+    "instagramHandle": "@_Technical_01",
+    "instagramUrl": "https://www.instagram.com/_Technical_01/",
+    "whatsappUrl": "https://whatsapp.com/channel/0029VaDFCbF9hXFDBUx8fe3E"
+  },
+  "dailySites": [
+    {
+      "date": "2026-12-30",
+      "slug": "2026-12-30-shilpa-studio",
+      "title": "Shilpa Studio — Architecture & Interior Design",
+      "shortTitle": "Shilpa Studio",
+      "category": "Editorial",
+      "description": "Contemporary courtyard architecture and minimalist interior design studio concept with an interactive space portfolio filter, realistic ₹ cost estimator, and brief builder.",
+      "url": "https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/",
+      "path": "sites/2026-12-30-shilpa-studio/",
+      "image": "sites/2026-12-30-shilpa-studio/hero.webp",
+      "accent": "#8C4B2C",
+      "accentDark": "#241D18",
+      "tags": ["Architecture", "₹ Estimator", "Portfolio Filter"],
+      "featured": true,
+      "internal": true
+    },
+    {
+      "date": "2026-12-30",
+      "slug": "velvet-studio-2026-12-30",
+      "title": "Velvet Studio — Salon Service Menu & Planner",
+      "shortTitle": "Velvet Studio",
+      "category": "Business",
+      "description": "Refined salon service menu featuring treatment search, category filters, estimated time and ₹ cost totals, and a copyable visit enquiry planner.",
+      "url": "https://tulsimeena.github.io/velvet-studio-2026-12-30/",
+      "accent": "#6E473B",
+      "accentDark": "#2C1D19",
+      "tags": ["Salon Demo", "Service Menu", "Enquiry Planner"],
+      "internal": false
+    },
+    {
+      "date": "2026-12-29",
+      "slug": "ember-and-bean-2026-12-29",
+      "title": "Ember & Bean — Interactive Cafe Menu",
+      "shortTitle": "Ember & Bean",
+      "category": "Hospitality",
+      "description": "Artisanal cafe menu showcase with dietary and budget filters, price sorting, local order planner, and crisp custom SVG illustrations.",
+      "url": "https://tulsimeena.github.io/ember-and-bean-2026-12-29/",
+      "accent": "#9A4A24",
+      "accentDark": "#281812",
+      "tags": ["Cafe Demo", "Order Planner", "SEO"],
+      "internal": false
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "thread-form-2026-12-28",
+      "title": "Thread & Form — Apparel Catalogue",
+      "shortTitle": "Thread & Form",
+      "category": "Business",
+      "description": "Responsive clothing lookbook and catalogue demonstration with live size and price filters plus an interactive garment shortlist.",
+      "url": "https://tulsimeena.github.io/thread-form-2026-12-28/",
+      "accent": "#3C534E",
+      "accentDark": "#192421",
+      "tags": ["Apparel", "Size Filter", "Shortlist"],
+      "internal": false
+    },
+    {
+      "date": "2026-12-27",
+      "slug": "chroma-lab-2026-12-27",
+      "title": "Chroma Lab — Color Palette & Contrast Tool",
+      "shortTitle": "Chroma Lab",
+      "category": "Tools",
+      "description": "Browser-based design utility for generating five-color harmonies, locking swatches, exporting CSS variables, and checking WCAG AA/AAA contrast.",
+      "url": "https://tulsimeena.github.io/chroma-lab-2026-12-27/",
+      "accent": "#B45309",
+      "accentDark": "#1E2229",
+      "tags": ["Design Utility", "WCAG Checker", "CSS Export"],
+      "internal": false
+    },
+    {
+      "date": "2026-12-26",
+      "slug": "aura-focus-2026-12-26",
+      "title": "AURA Focus — Interactive Productivity Concept",
+      "shortTitle": "AURA Focus",
+      "category": "Tools",
+      "description": "Minimal productivity workspace combining a procedural animated orbit visual, local task planner, and 15/25/45-minute focus timer.",
+      "url": "https://tulsimeena.github.io/aura-focus-2026-12-26/",
+      "accent": "#2E5B7A",
+      "accentDark": "#13202B",
+      "tags": ["Focus Timer", "Task Planner", "Animation"],
+      "internal": false
+    }
+  ],
+  "ecosystemProjects": [
+    {
+      "title": "AmitToolsX",
+      "category": "Online Utilities",
+      "description": "Fast, browser-based toolkit offering everyday utilities like image resizer, QR code generator, and password helpers.",
+      "url": "https://tulsimeena.github.io/AmitToolsX/"
+    },
+    {
+      "title": "AmitAIHub",
+      "category": "Directory",
+      "description": "Curated AI tools directory organized for writing, coding, image creation, and video editing discovery.",
+      "url": "https://tulsimeena.github.io/AmitAIHub/"
+    },
+    {
+      "title": "AmitQuizX",
+      "category": "Education",
+      "description": "Interactive general knowledge and competitive exam quiz experience covering science, history, and India.",
+      "url": "https://tulsimeena.github.io/AmitQuizX/"
+    },
+    {
+      "title": "Amitxmail",
+      "category": "Privacy Utility",
+      "description": "Lightweight temporary email interface built for quick testing, signups, and inbox privacy awareness.",
+      "url": "https://tulsimeena.github.io/Amitxmail/"
+    },
+    {
+      "title": "TECHNICAL 01 · Aman Meena",
+      "category": "Official Channel",
+      "description": "Community portal highlighting Aman Meena's digital education mission, tech reviews, and Instagram/WhatsApp channels.",
+      "url": "https://tulsimeena.github.io/Aman-meena/"
+    }
+  ]
+}
