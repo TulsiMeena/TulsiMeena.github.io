@@ -828,6 +828,7 @@ ${JSON.stringify(jsonLd, null, 2)}
       --sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
     html { scroll-behavior: smooth; }
     body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); line-height: 1.65; }
     img { display: block; max-width: 100%; height: auto; }
