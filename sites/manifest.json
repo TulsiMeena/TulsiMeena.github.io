@@ -15,6 +15,26 @@
   },
   "dailySites": [
     {
+      "date": "2026-12-31",
+      "slug": "2026-12-31-suryagrid-solar",
+      "title": "SuryaGrid Solar — Business Showcase",
+      "shortTitle": "SuryaGrid Solar",
+      "category": "Business",
+      "description": "Rooftop solar showcase featuring residential and commercial system tiers, subsidy-aware planning estimates, and a copyable site survey brief.",
+      "url": "https://tulsimeena.github.io/sites/2026-12-31-suryagrid-solar/",
+      "path": "sites/2026-12-31-suryagrid-solar/",
+      "image": "sites/2026-12-31-suryagrid-solar/hero.svg",
+      "accent": "#C95A12",
+      "accentDark": "#1E352B",
+      "tags": [
+        "Solar Energy",
+        "₹ Calculator",
+        "Survey Brief"
+      ],
+      "featured": true,
+      "internal": true
+    },
+    {
       "date": "2026-12-30",
       "slug": "2026-12-30-shilpa-studio",
       "title": "Shilpa Studio — Architecture & Interior Design",
@@ -26,7 +46,11 @@
       "image": "sites/2026-12-30-shilpa-studio/hero.webp",
       "accent": "#8C4B2C",
       "accentDark": "#241D18",
-      "tags": ["Architecture", "₹ Estimator", "Portfolio Filter"],
+      "tags": [
+        "Architecture",
+        "₹ Estimator",
+        "Portfolio Filter"
+      ],
       "featured": true,
       "internal": true
     },
@@ -40,7 +64,11 @@
       "url": "https://tulsimeena.github.io/velvet-studio-2026-12-30/",
       "accent": "#6E473B",
       "accentDark": "#2C1D19",
-      "tags": ["Salon Demo", "Service Menu", "Enquiry Planner"],
+      "tags": [
+        "Salon Demo",
+        "Service Menu",
+        "Enquiry Planner"
+      ],
       "internal": false
     },
     {
@@ -53,7 +81,11 @@
       "url": "https://tulsimeena.github.io/ember-and-bean-2026-12-29/",
       "accent": "#9A4A24",
       "accentDark": "#281812",
-      "tags": ["Cafe Demo", "Order Planner", "SEO"],
+      "tags": [
+        "Cafe Demo",
+        "Order Planner",
+        "SEO"
+      ],
       "internal": false
     },
     {
@@ -66,7 +98,11 @@
       "url": "https://tulsimeena.github.io/thread-form-2026-12-28/",
       "accent": "#3C534E",
       "accentDark": "#192421",
-      "tags": ["Apparel", "Size Filter", "Shortlist"],
+      "tags": [
+        "Apparel",
+        "Size Filter",
+        "Shortlist"
+      ],
       "internal": false
     },
     {
@@ -79,7 +115,11 @@
       "url": "https://tulsimeena.github.io/chroma-lab-2026-12-27/",
       "accent": "#B45309",
       "accentDark": "#1E2229",
-      "tags": ["Design Utility", "WCAG Checker", "CSS Export"],
+      "tags": [
+        "Design Utility",
+        "WCAG Checker",
+        "CSS Export"
+      ],
       "internal": false
     },
     {
@@ -92,7 +132,11 @@
       "url": "https://tulsimeena.github.io/aura-focus-2026-12-26/",
       "accent": "#2E5B7A",
       "accentDark": "#13202B",
-      "tags": ["Focus Timer", "Task Planner", "Animation"],
+      "tags": [
+        "Focus Timer",
+        "Task Planner",
+        "Animation"
+      ],
       "internal": false
     }
   ],

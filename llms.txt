@@ -10,6 +10,7 @@
 - WhatsApp Channel: https://whatsapp.com/channel/0029VaDFCbF9hXFDBUx8fe3E
 
 ## Daily Published Websites
+- [SuryaGrid Solar — Business Showcase](https://tulsimeena.github.io/sites/2026-12-31-suryagrid-solar/): Rooftop solar showcase featuring residential and commercial system tiers, subsidy-aware planning estimates, and a copyable site survey brief. (2026-12-31)
 - [Shilpa Studio — Architecture & Interior Design](https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/): Contemporary courtyard architecture and minimalist interior design studio concept with an interactive space portfolio filter, realistic ₹ cost estimator, and brief builder. (2026-12-30)
 - [Velvet Studio — Salon Service Menu & Planner](https://tulsimeena.github.io/velvet-studio-2026-12-30/): Refined salon service menu featuring treatment search, category filters, estimated time and ₹ cost totals, and a copyable visit enquiry planner. (2026-12-30)
 - [Ember & Bean — Interactive Cafe Menu](https://tulsimeena.github.io/ember-and-bean-2026-12-29/): Artisanal cafe menu showcase with dietary and budget filters, price sorting, local order planner, and crisp custom SVG illustrations. (2026-12-29)
