@@ -15,6 +15,26 @@
   },
   "dailySites": [
     {
+      "date": "2027-01-01",
+      "slug": "2027-01-01-ivory-dental-care",
+      "title": "Ivory Dental Care — Editorial Showcase",
+      "shortTitle": "Ivory Dental Care",
+      "category": "Editorial",
+      "description": "Minimalist dental clinic showcase with treatment filtering, transparent illustrative ₹ care estimates, and an appointment visit planner.",
+      "url": "https://tulsimeena.github.io/sites/2027-01-01-ivory-dental-care/",
+      "path": "sites/2027-01-01-ivory-dental-care/",
+      "image": "sites/2027-01-01-ivory-dental-care/hero.svg",
+      "accent": "#2A6F72",
+      "accentDark": "#163B3D",
+      "tags": [
+        "Healthcare",
+        "Care Planner",
+        "Accessible UI"
+      ],
+      "featured": true,
+      "internal": true
+    },
+    {
       "date": "2026-12-31",
       "slug": "2026-12-31-suryagrid-solar",
       "title": "SuryaGrid Solar — Business Showcase",
