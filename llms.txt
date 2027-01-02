@@ -10,6 +10,7 @@
 - WhatsApp Channel: https://whatsapp.com/channel/0029VaDFCbF9hXFDBUx8fe3E
 
 ## Daily Published Websites
+- [Mitti Bakehouse — Hospitality Showcase](https://tulsimeena.github.io/sites/2027-01-02-mitti-bakehouse/): Artisanal bakery storefront concept featuring daily bake categories, eggless filtering, and a custom celebration box planner. (2027-01-02)
 - [Ivory Dental Care — Editorial Showcase](https://tulsimeena.github.io/sites/2027-01-01-ivory-dental-care/): Minimalist dental clinic showcase with treatment filtering, transparent illustrative ₹ care estimates, and an appointment visit planner. (2027-01-01)
 - [SuryaGrid Solar — Business Showcase](https://tulsimeena.github.io/sites/2026-12-31-suryagrid-solar/): Rooftop solar showcase featuring residential and commercial system tiers, subsidy-aware planning estimates, and a copyable site survey brief. (2026-12-31)
 - [Shilpa Studio — Architecture & Interior Design](https://tulsimeena.github.io/sites/2026-12-30-shilpa-studio/): Contemporary courtyard architecture and minimalist interior design studio concept with an interactive space portfolio filter, realistic ₹ cost estimator, and brief builder. (2026-12-30)

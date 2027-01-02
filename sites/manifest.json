@@ -15,6 +15,26 @@
   },
   "dailySites": [
     {
+      "date": "2027-01-02",
+      "slug": "2027-01-02-mitti-bakehouse",
+      "title": "Mitti Bakehouse — Hospitality Showcase",
+      "shortTitle": "Mitti Bakehouse",
+      "category": "Hospitality",
+      "description": "Artisanal bakery storefront concept featuring daily bake categories, eggless filtering, and a custom celebration box planner.",
+      "url": "https://tulsimeena.github.io/sites/2027-01-02-mitti-bakehouse/",
+      "path": "sites/2027-01-02-mitti-bakehouse/",
+      "image": "sites/2027-01-02-mitti-bakehouse/hero.svg",
+      "accent": "#A94F22",
+      "accentDark": "#3B1F12",
+      "tags": [
+        "Bakery",
+        "Box Planner",
+        "Responsive"
+      ],
+      "featured": true,
+      "internal": true
+    },
+    {
       "date": "2027-01-01",
       "slug": "2027-01-01-ivory-dental-care",
       "title": "Ivory Dental Care — Editorial Showcase",
